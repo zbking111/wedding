@@ -25,7 +25,8 @@
       "place": "Tư gia nhà gái",
       "addr": "Nong Thâm, Cai Kinh, Lang Son",
       "map": "https://maps.app.goo.gl/ci6V4yfQKwjfMoceA",
-      "invite": false
+      "invite": false,
+      "lunar": "Tức 19/11 năm Bính Ngọ"
     },
     {
       "title": "Tiệc cưới nhà gái",
@@ -34,25 +35,29 @@
       "place": "Tư gia nhà gái",
       "addr": "Nong Thâm, Cai Kinh, Lạng Sơn",
       "map": "https://maps.app.goo.gl/ci6V4yfQKwjfMoceA",
-      "invite": false
+      "invite": false,
+      "lunar": "Tức 19/11 năm Bính Ngọ"
     },
     {
       "title": "Lễ thành hôn",
       "date": "2026-12-27",
       "time": "15:00",
-      "place": "Tư gia nhà trai",
-      "addr": "Dong Long,Van Ha,Bac Ninh",
-      "map": "https://maps.app.goo.gl/kgrrh6g99BuHisQH9",
-      "invite": false
+      "place": "Nhà văn hoá TDP Đông Long,Vân Hà,Bắc Ninh",
+      "addr": "Đông Long,Vân Hà,Bắc Ninh",
+      "map": "https://maps.app.goo.gl/NRv342Hqw497vgg96",
+      "side": "trai",
+      "invite": true
     },
     {
       "title": "Tiệc cưới nhà trai",
       "date": "2026-12-27",
       "time": "16:00",
-      "place": "[Nhà hàng / tư gia nhà trai]",
-      "addr": "Dong Long,Van Ha,Bac Ninh",
-      "map": "https://maps.app.goo.gl/kgrrh6g99BuHisQH9",
-      "invite": false
+      "place": "Nhà văn hoá TDP Đông Long,Vân Hà,Bắc Ninh",
+      "addr": "Đông Long,Vân Hà,Bắc Ninh",
+      "map": "https://maps.app.goo.gl/NRv342Hqw497vgg96",
+      "side": "trai",
+      "invite": true,
+      "lunar": "Tức 19/11 năm Bính Ngọ"
     }
   ],
   "groom": {

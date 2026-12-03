@@ -19,42 +19,42 @@
   ],
   "events": [
     {
-      "title": "Lễ vu quy",
+      "title": "Lễ Vu Quy",
       "date": "2026-12-27",
       "time": "08:00",
-      "place": "Tư gia nhà gái",
+      "place": "Tư Gia Nhà Gái",
       "addr": "Nong Thâm, Cai Kinh, Lang Son",
       "map": "https://maps.app.goo.gl/ci6V4yfQKwjfMoceA",
       "invite": false,
       "lunar": "Tức 19/11 năm Bính Ngọ"
     },
     {
-      "title": "Tiệc cưới nhà gái",
+      "title": "Tiệc Cưới Nhà Gái",
       "date": "2026-12-27",
       "time": "10:00",
-      "place": "Tư gia nhà gái",
+      "place": "Tư Gia Nhà Gái",
       "addr": "Nong Thâm, Cai Kinh, Lạng Sơn",
       "map": "https://maps.app.goo.gl/ci6V4yfQKwjfMoceA",
       "invite": false,
       "lunar": "Tức 19/11 năm Bính Ngọ"
     },
     {
-      "title": "Lễ thành hôn",
+      "title": "Lễ Thành Hôn",
       "date": "2026-12-27",
       "time": "15:00",
-      "place": "Nhà văn hoá TDP Đông Long,Vân Hà,Bắc Ninh",
-      "addr": "Đông Long,Vân Hà,Bắc Ninh",
+      "place": "Nhà văn hoá TDP Đông Long",
+      "addr": "Nhà văn hoá TDP Đông Long,Phường Vân Hà,Thành Phố Bắc Ninh",
       "map": "https://maps.app.goo.gl/NRv342Hqw497vgg96",
       "side": "trai",
       "invite": false,
       "lunar": "Tức 19/11 năm Bính Ngọ"
     },
     {
-      "title": "Tiệc cưới nhà trai",
+      "title": "Tiệc Cưới Nhà Trai",
       "date": "2026-12-27",
       "time": "16:00",
-      "place": "Nhà văn hoá TDP Đông Long,Vân Hà,Bắc Ninh",
-      "addr": "Đông Long,Vân Hà,Bắc Ninh",
+      "place": "Nhà văn hoá TDP Đông Long",
+      "addr": "Nhà văn hoá TDP Đông Long,Phường Vân Hà,Thành Phố Bắc Ninh",
       "map": "https://maps.app.goo.gl/NRv342Hqw497vgg96",
       "side": "trai",
       "invite": true,
@@ -69,27 +69,27 @@
   },
   "gifts": [
     {
-      "title": "Mừng cưới đến chú rể",
+      "title": "Mừng Cưới Đến Chú Rể",
       "bank": "[Ngân hàng]",
       "no": "[Số tài khoản]",
       "name": "[TÊN CHỦ TÀI KHOẢN]"
     },
     {
-      "title": "Mừng cưới đến cô dâu",
+      "title": "Mừng Cưới Đến Cô Dâu",
       "bank": "[Ngân hàng]",
       "no": "[Số tài khoản]",
       "name": "[TÊN CHỦ TÀI KHOẢN]"
     }
   ],
   "sections": {
-    "video": true,
+    "video": false,
     "album": true,
     "calendar": true,
     "story": true,
     "letter": true,
     "events": true,
     "couple": true,
-    "party": true,
+    "party": false,
     "gifts": true,
     "wishes": true,
     "rsvp": true,

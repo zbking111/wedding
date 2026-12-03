@@ -23,6 +23,24 @@ git push (sửa code) ──────┴─> GitHub `zbking111/wedding` (nhá
   Pages CMS tự commit "(via Pages CMS)" lên `main` → **luôn `git pull --rebase` trước khi push**.
 - Upload qua Pages CMS giới hạn thực tế ~3,3 MB/file (CMS gửi file dạng base64 qua server của họ, giới hạn ~4,5 MB/request; file lớn hơn báo lỗi 4xx). File lớn (mp3, ảnh nặng) thì nén rồi commit thẳng bằng git vào `media/images/`.
 
+## ⚠️ Ảnh album — BẮT BUỘC chạy `toi-uu-anh.py` sau khi có người up ảnh
+
+Hosting là web tĩnh, **không tự xử lý ảnh**. Ảnh up qua Pages CMS là ảnh gốc của thợ (6–8 MB, 4000×6000,
+thường ở **Adobe RGB**). Nếu để nguyên: album tải không nổi (tile trắng/vỡ); nếu nén sai (xoá ICC) thì **lệch màu**.
+
+**Sau mỗi lần có người up/sửa ảnh qua CMS**, từ thư mục repo chạy:
+
+```
+git pull --rebase            # kéo ảnh CMS vừa commit về
+python3 toi-uu-anh.py        # convert sRGB + nén bản zoom 3200px + sinh thumbnail (cần: pip install pillow)
+git add media/images && git commit -m "Toi uu anh album" && git pull --rebase && git push
+```
+
+Script tự bỏ qua ảnh đã tối ưu (chạy lại nhiều lần an toàn). Mỗi ảnh album thành 2 bản:
+`<tên>.jpg` = bản zoom nét (~0,5 MB, dùng khi xem to), `<tên>.thumb.jpg` = bản nhẹ (~40 KB, dùng ở lưới).
+Engine tự chọn 2 bản; nếu thiếu `.thumb.jpg` thì tự dùng bản zoom (không lỗi, chỉ nặng hơn). **Đừng xoá ICC thủ công** —
+luôn dùng script để màu đúng. Ảnh gốc 6000px chỉ còn trong lịch sử git (lấy lại được nếu cần in khổ lớn).
+
 ## Cấu trúc file
 
 - `index.html` — vỏ ~20 dòng: thẻ meta + tải `head.js`, `app.css`, `app.js` từ engine v1. `app.js` dựng trang rồi `fetch("content/site.json")`.
@@ -30,6 +48,8 @@ git push (sửa code) ──────┴─> GitHub `zbking111/wedding` (nhá
 - `content/site.json` — dữ liệu trang (CMS sửa file này).
 - `.pages.yml` — schema form của Pages CMS. Thêm trường mới vào JSON thì thêm field ở đây; JS phải chịu được trường thiếu (dữ liệu cũ không có).
 - `media/images/` — ảnh và nhạc do CMS tải lên (đường dẫn công khai `/media/images/...`). `ngay-cuoi.mp3` = nhạc nền đang chọn (đã nén 96 kbps).
+  Ảnh album có thêm bản `*.thumb.jpg` (do `toi-uu-anh.py` sinh ra, không có trong CMS).
+- `toi-uu-anh.py` — tối ưu ảnh album sau khi up qua CMS (convert sRGB, nén bản zoom, tạo thumbnail). Xem mục "⚠️ Ảnh album" ở trên.
 - `tao-link.html` — vỏ trang tạo link thiệp mời theo tên khách (code ở engine: `tao-link.css`, `tao-link.js`).
 - `content/site.ja.json` — bản dịch tiếng Nhật của các chữ trong site.json (KHÔNG sửa qua CMS; nhờ Claude dịch lại khi site.json đổi nội dung).
   Chỉ chứa trường chữ cần dịch; được ghép lên site.json (mảng ghép theo vị trí, thiếu/rỗng → giữ tiếng Việt).
@@ -79,6 +99,6 @@ Mục rỗng (album, chuyện tình yêu, phù dâu phù rể, sự kiện) tự
 
 ## Việc còn mở
 
-- Album chưa có ảnh (ảnh đang nằm ở heroPhoto) → thêm trong CMS mục "Album ảnh cưới".
+- Album đã có 4 ảnh (đã tối ưu bằng `toi-uu-anh.py`). Còn 2 ảnh đã up nhưng chưa thêm vào album: `our47652-1`, `our47754-1`.
 - Thông tin thật còn để `[...]`: địa chỉ, tên cha mẹ, tài khoản ngân hàng, QR, giới thiệu.
 - Có thể gắn tên miền riêng cho link gọn hơn.

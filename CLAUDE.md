@@ -50,6 +50,16 @@ luôn dùng script để màu đúng. Ảnh gốc 6000px chỉ còn trong lịch
 - `media/images/` — ảnh và nhạc do CMS tải lên (đường dẫn công khai `/media/images/...`). `ngay-cuoi.mp3` = nhạc nền đang chọn (đã nén 96 kbps).
   Ảnh album có thêm bản `*.thumb.jpg` (do `toi-uu-anh.py` sinh ra, không có trong CMS).
 - `toi-uu-anh.py` — tối ưu ảnh album sau khi up qua CMS (convert sRGB, nén bản zoom, tạo thumbnail). Xem mục "⚠️ Ảnh album" ở trên.
+- `media/images/og-card.jpg` — ảnh thẻ link preview 1200×630 (ảnh cưới + tên + ngày), dùng cho `og:image`. Xem mục "Link preview" bên dưới.
+
+## Link preview (thẻ OG khi gửi link qua Messenger/Zalo/Facebook)
+
+Thẻ xem trước = **Open Graph** `<meta property="og:...">` ĐẶT TĨNH trong `index.html` (crawler của Zalo/Facebook
+KHÔNG chạy JS, nên không đọc được thẻ do engine sinh). `og:image` phải là **URL tuyệt đối** `https://.../media/images/og-card.jpg`.
+Ảnh thẻ chuẩn **1200×630** (ngang) để hiện ảnh lớn. Đổi ảnh/tên trên thẻ → sửa lại rồi tạo lại `og-card.jpg` (script tạo thẻ
+dùng Pillow + font Baskerville, nằm trong lịch sử chat; màu wine #8c2f39, gold #b8935a, nền #f8f1f1).
+Sau khi đổi, nhờ Facebook đọc lại cache: dán link vào https://developers.facebook.com/tools/debug/ bấm "Scrape Again"
+(Zalo cũng tự làm mới sau một thời gian).
 - `tao-link.html` — vỏ trang tạo link thiệp mời theo tên khách (code ở engine: `tao-link.css`, `tao-link.js`).
 - `content/site.ja.json` — bản dịch tiếng Nhật của các chữ trong site.json (KHÔNG sửa qua CMS; nhờ Claude dịch lại khi site.json đổi nội dung).
   Chỉ chứa trường chữ cần dịch; được ghép lên site.json (mảng ghép theo vị trí, thiếu/rỗng → giữ tiếng Việt).

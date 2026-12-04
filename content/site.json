@@ -64,9 +64,11 @@
     }
   ],
   "groom": {
+    "photo": "/media/images/chibinam.png",
     "bio": "Con ông [Tên bố] và bà [Tên mẹ]. [Vài dòng giới thiệu về chú rể]"
   },
   "bride": {
+    "photo": "/media/images/file.png",
     "bio": "Con ông [Tên bố] và bà [Tên mẹ]. [Vài dòng giới thiệu về cô dâu]"
   },
   "gifts": [

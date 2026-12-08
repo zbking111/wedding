@@ -87,7 +87,7 @@
   ],
   "sections": {
     "video": false,
-    "album": false,
+    "album": true,
     "calendar": true,
     "story": true,
     "letter": true,

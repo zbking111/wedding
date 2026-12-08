@@ -62,7 +62,8 @@ Sau khi đổi, nhờ Facebook đọc lại cache: dán link vào https://develo
 (Zalo cũng tự làm mới sau một thời gian).
 - `tao-link.html` — vỏ trang tạo link thiệp mời theo tên khách (code ở engine: `tao-link.css`, `tao-link.js`).
 - `content/site.ja.json` — bản dịch tiếng Nhật của các chữ trong site.json (KHÔNG sửa qua CMS; nhờ Claude dịch lại khi site.json đổi nội dung).
-  Chỉ chứa trường chữ cần dịch; được ghép lên site.json (mảng ghép theo vị trí, thiếu/rỗng → giữ tiếng Việt).
+  Chỉ chứa trường chữ cần dịch; được ghép lên site.json (mảng ghép theo vị trí). Quy ước giá trị: **thiếu/rỗng (`""`) → giữ tiếng Việt**;
+  **`null` → ẩn hẳn field đó ở bản tiếng Nhật** (vd. `"bio": null` ở groom/bride để ẩn phần giới thiệu khi không muốn dịch tên cha mẹ).
   Không đưa dữ liệu thật (số tài khoản, ngân hàng, địa chỉ, ngày giờ, ảnh) vào đây, để luôn lấy từ site.json.
 
 ## Tiếng Nhật (`?lang=ja`, hoặc `lang=jp`)

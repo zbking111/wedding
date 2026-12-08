@@ -45,6 +45,8 @@ luôn dùng script để màu đúng. Ảnh gốc 6000px chỉ còn trong lịch
 
 - `index.html` — vỏ ~20 dòng: thẻ meta + tải `head.js`, `app.css`, `app.js` từ engine v1. `app.js` dựng trang rồi `fetch("content/site.json")`.
   Chỉ sửa file này khi đổi thẻ meta/og hoặc đổi phiên bản engine (v1 → v2).
+  Có `<style>` override riêng cho trang này: font viết tay dùng **Ephesis** (thay `--f-script` mặc định Dancing Script của engine)
+  và bỏ in đậm các chữ script (Ephesis chỉ có nét 400). Đổi font viết tay → sửa `<style>` + link Google Fonts ở đây, không đụng engine.
 - `content/site.json` — dữ liệu trang (CMS sửa file này).
 - `.pages.yml` — schema form của Pages CMS. Thêm trường mới vào JSON thì thêm field ở đây; JS phải chịu được trường thiếu (dữ liệu cũ không có).
 - `media/images/` — ảnh và nhạc do CMS tải lên (đường dẫn công khai `/media/images/...`). `ngay-cuoi.mp3` = nhạc nền đang chọn (đã nén 96 kbps).

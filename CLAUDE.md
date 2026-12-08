@@ -58,8 +58,9 @@ luôn dùng script để màu đúng. Ảnh gốc 6000px chỉ còn trong lịch
 
 Thẻ xem trước = **Open Graph** `<meta property="og:...">` ĐẶT TĨNH trong `index.html` (crawler của Zalo/Facebook
 KHÔNG chạy JS, nên không đọc được thẻ do engine sinh). `og:image` phải là **URL tuyệt đối** `https://.../media/images/og-card.jpg`.
-Ảnh thẻ chuẩn **1200×630** (ngang) để hiện ảnh lớn. Đổi ảnh/tên trên thẻ → sửa lại rồi tạo lại `og-card.jpg` (script tạo thẻ
-dùng Pillow + font Baskerville, nằm trong lịch sử chat; màu wine #8c2f39, gold #b8935a, nền #f8f1f1).
+Ảnh thẻ chuẩn **1200×630** (ngang, tỷ lệ 1.905) để hiện ảnh lớn, không bị app crop. `og-card.jpg` hiện tại được ghép từ
+`g-t.jpg` (card Save the date thợ gửi, up qua CMS, 1422×800 ~1.778) đặt trọn vào khung 1200×630, nền hồng `#f9f0f1` khớp màu card
+(contain, viền ~40px 2 bên → không cắt mất gì). Đổi ảnh thẻ: thay `g-t.jpg` rồi ghép lại vào khung 1200×630 (Pillow, nhờ Claude).
 Sau khi đổi, nhờ Facebook đọc lại cache: dán link vào https://developers.facebook.com/tools/debug/ bấm "Scrape Again"
 (Zalo cũng tự làm mới sau một thời gian).
 - `tao-link.html` — vỏ trang tạo link thiệp mời theo tên khách (code ở engine: `tao-link.css`, `tao-link.js`).

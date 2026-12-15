@@ -49,7 +49,7 @@
       "addr": "TDP Đông Long,Phường Vân Hà,Thành Phố Bắc Ninh",
       "map": "https://maps.app.goo.gl/7xiEAWARdqdhW4Gx7?g_st=ic",
       "side": "trai",
-      "invite": false,
+      "invite": true,
       "lunar": "Tức 19/11 năm Bính Ngọ"
     },
     {
@@ -60,7 +60,7 @@
       "addr": "TDP Đông Long,Phường Vân Hà,Thành Phố Bắc Ninh",
       "map": "https://maps.app.goo.gl/7xiEAWARdqdhW4Gx7?g_st=ic",
       "side": "trai",
-      "invite": true,
+      "invite": false,
       "lunar": "Tức 19/11 năm Bính Ngọ"
     }
   ],

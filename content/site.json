@@ -75,12 +75,14 @@
     {
       "title": "Mừng Cưới Đến Cô Dâu Chú Rể",
       "bank": "MB Bank ",
+      "no": "80016091996",
+      "name": "NGUYEN THI GAM",
       "qr": "/media/images/2026-12-15-19-24-29.png"
     }
   ],
   "sections": {
     "video": false,
-    "album": false,
+    "album": true,
     "calendar": true,
     "story": true,
     "letter": true,

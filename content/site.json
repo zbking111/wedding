@@ -73,16 +73,9 @@
   },
   "gifts": [
     {
-      "title": "Mừng Cưới Đến Chú Rể",
-      "bank": "[Ngân hàng]",
-      "no": "[Số tài khoản]",
-      "name": "[TÊN CHỦ TÀI KHOẢN]"
-    },
-    {
-      "title": "Mừng Cưới Đến Cô Dâu",
-      "bank": "[Ngân hàng]",
-      "no": "[Số tài khoản]",
-      "name": "[TÊN CHỦ TÀI KHOẢN]"
+      "title": "Mừng Cưới Đến Cô Dâu Chú Rể",
+      "bank": "MB Bank ",
+      "qr": "/media/images/2026-12-15-19-24-29.png"
     }
   ],
   "sections": {
@@ -94,7 +87,7 @@
     "events": true,
     "couple": true,
     "party": false,
-    "gifts": false,
+    "gifts": true,
     "wishes": true,
     "rsvp": true,
     "hearts": true,

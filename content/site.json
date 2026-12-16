@@ -90,7 +90,7 @@
     "events": true,
     "couple": true,
     "party": false,
-    "gifts": true,
+    "gifts": false,
     "wishes": true,
     "rsvp": true,
     "hearts": true,
